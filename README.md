@@ -1,6 +1,17 @@
 whatif - Do Excel style what if? analysis in Python
 ===================================================
 
+Flight disruption risk pilot (notebook)
+---------------------------------------
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HarrisonGrubb/whatif/blob/claude/affectionate-archimedes-zwo7m5/notebooks/flight_disruption_risk_pilot.ipynb)
+
+`notebooks/flight_disruption_risk_pilot.ipynb` is a self-contained Google Colab notebook that tests whether free, open
+data can predict, up to 48 hours before departure, whether a US domestic flight will be disrupted, severely delayed (5h+),
+moderately delayed (1-5h) or on time. It downloads BTS on-time data and archived NWS station forecasts, audits itself
+for leakage, compares three model tiers against two baselines, backtests the "move my flight" decision and ends with a
+go/no-go verdict. Open it with the badge and choose *Runtime -> Run all*; no credentials are needed.
+
 Related blog posts
 ----------------------------------
 
